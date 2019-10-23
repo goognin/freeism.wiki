@@ -63,7 +63,7 @@ To calculate the top givers' leaderboard we have to sum up every joypower transa
 
 We can increase the complexity by adding more layers of joypower transactions. I.e. if Jimmy Wales (Wikipedia founder) has 10M score and he allocated 10% of his daily joypower to his cook, the cook gets 1M score.
 
-# Questions & Answers
+# 🤔 Questions & Answers
 Freeism is a new concept, so we have to polish it a lot with questions and answers 🤓  
 Feel free to add both of them here:
 
@@ -74,7 +74,7 @@ I.e. when someone allocates a joypower, he don't lose his joypower, because it w
 Plus, if there was something extraordinary joyful at the end of the day, one can set the joypower to that experience and all the previous ratios for the day will be updated. 
 
 ## How shall we manage wholesale B2B interactions?
-Subj.  
+How shall we use those happy coins for the B2B relationships? It doesn’t look fair to change an oil tanker for 1 happy coin. Even if it will be 100% for the day for the receiving company. Even if we consider oil and tankers as abundant resources :)  
   
 ## How shall we count repeating interactions?
 SaaS, shampoo that we use and enjoy daily, etc.  
@@ -85,4 +85,30 @@ Look like yes:
 * A lot of things provided for free in exchange for watching ads.
 * Abundant resources like the food provided for free for the homeless.
   
-## 
+## How shall we manage scientific, research and other long-term activities with don’t provide an instant guaranteed service? 
+Subj.  
+  
+## How to thank a person for an inspiring conversation?
+Freeism is also perfect in this case: I’ve got an inspiring talk with someone and I’d like to help him somehow. Giving money will look weird, but I can’t provide direct help neither, because the recipient doesn’t need it or works in a different industry.  
+  
+## How business shareholders will get a profit? 
+How they will get a profit (if they need one in Freesim, LOL)?
+Shall they receive some joypower proportional to their equity stake?
+
+## KYC/AML
+There will be no need in KYC/AML procedures because there’s no sense in joy-laundering 🤣  
+  
+## Sanctions/Tradewars
+And no sanctions too. Imagine a president declaring: our people should never bring joy to any citizen of XYZ 😆
+
+## How to manage joypower for babies and moms?
+Mom will post instead of her kid?  
+Fathers will allocate their joypower for the family?  
+  
+## Legal framework, taxes, accounting
+Joypower is much more convenient than fiat money. It’s interesting how central banks will try to limit the Abundance Economics (like they try to do with BTC). 
+But any regulation of it would be as absurd, as trying to set up a sanctions or a trade war (see above).
+Do we still need a legal framework to account joypower, pay taxes, 401k, etc? There was a similar experience with crypto: early crypto adopters thought they would be able to dodge the legal stuff and create a parallel Universe, but no. That’s why we’ve taught a few govs on legalizing crypto.  
+  
+## Loans
+And there will be no need for loans, especially mortgages, student loans and credit cards. And we will barely need a bank in Freeism.
