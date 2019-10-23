@@ -63,5 +63,26 @@ To calculate the top givers' leaderboard we have to sum up every joypower transa
 
 We can increase the complexity by adding more layers of joypower transactions. I.e. if Jimmy Wales (Wikipedia founder) has 10M score and he allocated 10% of his daily joypower to his cook, the cook gets 1M score.
 
-# Questions
-Freeism is a new concept, so we have to polish it a lot with questions and answers 🤓
+# Questions & Answers
+Freeism is a new concept, so we have to polish it a lot with questions and answers 🤓  
+Feel free to add both of them here:
+
+## Are there any coins?
+No.  
+Unlike Capitalism, Socialism, and even Crypto-economies, Freeism is an additive-only game.  
+I.e. when someone allocates a joypower, he don't lose his joypower, because it will regenerate the next day.  
+Plus, if there was something extraordinary joyful at the end of the day, one can set the joypower to that experience and all the previous ratios for the day will be updated. 
+
+## How shall we manage wholesale B2B interactions?
+Subj.  
+  
+## How shall we count repeating interactions?
+SaaS, shampoo that we use and enjoy daily, etc.  
+  
+## Are we already on our way to Freeism? 
+Look like yes:  
+* Celebrities (who provide a lot of joy for millions of people) receive a ton of things for free from their fans.
+* A lot of things provided for free in exchange for watching ads.
+* Abundant resources like the food provided for free for the homeless.
+  
+## 
