@@ -53,4 +53,8 @@ Joypower is a measure of how one person has enjoyed the interaction with another
   
 ## Example Calculation of Joypower
 If Bob wants to eat he just goes to Walmart, picks a banana and goes away.  
-And he will pay for his purchase via setting a joypower 
+And he will pay for his purchase via setting a joypower as a measure of how great was his experience of going to Walmart for the banana.  
+  
+Let's consider everybody has 100% of joypower for every 24 hours.  
+Everyone can allocate his joypower to whatever goods and services in any proportion each day.  
+For instance, today Bob allocated 20% for housing, 30% for his work, 10% for food, 30% for family and 10% for books. Each day Bob's allocation of joypower can vary.  
