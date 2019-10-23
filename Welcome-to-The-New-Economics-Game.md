@@ -21,17 +21,36 @@ Let's imagine how we can build this new world.
 Where  
 `A(r) = ProducingSpeed(r) / ( UsersAmount * ConsumingSpeedPerUser(r))`  
 `G(u) = PlaceInTopGivers(u) / UsersAmount`  
-
-## Example  
-Let's take potato as an example resource in a small community.  
   
-UsersAmount = 100 persons  
-ProducingSpeed(potato) = 5 kg/day  
-ConsumingSpeedPerUser(potato) = 0.5 kg/day/person  
-PlaceInTopGivers(Alice) = 10  
+**A(r) is a measure of scarcity of the resource.**  
+If there are many more bananas produced than people could consume, A(banana) > 100%.  
+If there are fewer Lambos than people, A(Lambo) < 100%.  
   
-A(potato) = 5/(100*0.5) = 10%  
-G(Alice) = 10/100 = 10%  
+**G(u) is a measure of how much one contributes to the community's happiness.**  
+It's the percentile of the top givers' leaderboard that one fits.  
+If John doesn't contribute anything he is in 100% percentile, i.e. G(John) = 100%.  
+If Alice contributes a lot and she's in 5% of the top givers, G(Alice) = 5%.  
+  
+## Example Calculation of A>=G
+Let's take potato as an example resource in a small community of 100 people.  
+  
+`UsersAmount = 100 persons`  
+`ProducingSpeed(potato) = 5 kg/day`  
+`ConsumingSpeedPerUser(potato) = 0.5 kg/day/person`  
+`PlaceInTopGivers(Alice) = 10`  
+  
+`A(potato) = 5/(100*0.5) = 10%`  
+`G(Alice) = 10/100 = 10%`  
 
-A(potato) = G(Alice)  
-Hooray, Alice takes a potato for free.
+`A(potato) = G(Alice)`  
+  
+🎉 Hooray, Alice takes a potato for free, because she contributes a lot.  
+  
+## Top Givers Leaderboard
+How shall we calculate the top givers' leaderboard?  
+We will accumulate **joypower** that this person delivers to the people in the community.  
+Joypower is a measure of how one person has enjoyed the interaction with another one.  
+  
+## Example Calculation of Joypower
+If Bob wants to eat he just goes to Walmart, picks a banana and goes away.  
+And he will pay for his purchase via setting a joypower 
