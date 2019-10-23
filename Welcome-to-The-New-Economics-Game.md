@@ -58,3 +58,7 @@ And he will pay for his purchase via setting a joypower as a measure of how grea
 Let's consider everybody has 100% of joypower for every 24 hours.  
 Everyone can allocate his joypower to whatever goods and services in any proportion each day.  
 For instance, today Bob allocated 20% for housing, 30% for his work, 10% for food, 30% for family and 10% for books. Each day Bob's allocation of joypower can vary.  
+
+To calculate the top givers' leaderboard we have to sum up every joypower transaction. For example, today Walmart delivered an average 10% of joypower to 100M people. That means Walmart gets a 10M score. 
+
+We can increase the complexity by adding more layers of joypower transactions. I.e. if Jimmy Wales (Wikipedia founder) has 10M score and he allocated 10% of his daily joypower to his cook, the cook gets 1M score.
