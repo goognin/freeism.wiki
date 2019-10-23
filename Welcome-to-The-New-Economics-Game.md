@@ -62,3 +62,6 @@ For instance, today Bob allocated 20% for housing, 30% for his work, 10% for foo
 To calculate the top givers' leaderboard we have to sum up every joypower transaction. For example, today Walmart delivered an average 10% of joypower to 100M people. That means Walmart gets a 10M score. 
 
 We can increase the complexity by adding more layers of joypower transactions. I.e. if Jimmy Wales (Wikipedia founder) has 10M score and he allocated 10% of his daily joypower to his cook, the cook gets 1M score.
+
+# Questions
+Freeism is a new concept, so we have to polish it a lot with questions and answers 🤓
