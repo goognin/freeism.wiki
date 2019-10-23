@@ -76,8 +76,9 @@ Plus, if there was something extraordinary joyful at the end of the day, one can
 ## How shall we manage wholesale B2B interactions?
 How shall we use those happy coins for the B2B relationships? It doesn’t look fair to change an oil tanker for 1 happy coin. Even if it will be 100% for the day for the receiving company. Even if we consider oil and tankers as abundant resources :)  
   
-## How shall we count repeating interactions?
-SaaS, shampoo that we use and enjoy daily, etc.  
+## How shall we count recurring interactions?
+SaaS, shampoo that we use and enjoy daily, etc. 
+Okay, if I’ve bought a shampoo and I’m happy each day while smelling a gorgeous aroma 😊 But I’ve already left my joypower in Walmart at the cash desk. Can I still send my joypower to the Shampoo Inc.? Does shampoo bottle have to remind me somehow with a QR-code on it?) 
   
 ## Are we already on our way to Freeism? 
 Look like yes:  
@@ -111,4 +112,29 @@ But any regulation of it would be as absurd, as trying to set up a sanctions or 
 Do we still need a legal framework to account joypower, pay taxes, 401k, etc? There was a similar experience with crypto: early crypto adopters thought they would be able to dodge the legal stuff and create a parallel Universe, but no. That’s why we’ve taught a few govs on legalizing crypto.  
   
 ## Loans
-And there will be no need for loans, especially mortgages, student loans and credit cards. And we will barely need a bank in Freeism.
+And there will be no need for loans, especially mortgages, student loans and credit cards. And we will barely need a bank in Freeism.  
+  
+## VC
+So, there would be a whole lot of room for the new wave of startups to fertilize this new soil. Wondering who would be the first VC to jump into the game.  
+  
+## Arbitrage with non-Freeism space
+How shall we manage the arbitrage temptation? A resource could be abundant in country X, but scarce in Y. There will be a ton of guys focused on exporting the resource from X to Y. And that will decrease the abundance of the resource in country A which will distort A>G balance.  
+  
+If we pick a community of <1M ppl, it would not produce everything it needs internally. There will be an impo-expo with foreigners. It will lower down the A, because producers will have to export something. I.e. we have to net export from the ResourceProducingSpeed.  
+  
+Producers would be motivated to export their produce, because capitalistic foreigners treat it as a scarce resource and exchange it for another scarce resource. And they pay with money allowing to buy what's missing inside the community. Fighting Temptations...  
+  
+## Buing an equity shares
+If in Freeism one can buy an equity share for fiat money, the only thing people should do is to dump all the fiat into buying shares of the Netflix-like companies to get the highest ROI in joypower.  
+  
+## Cast system
+How to avoid a cast system (establishment) in Freeism? What timeframe shall we pick to calculate the leaderboard of the top givers? 5 years like FIFA or ATP? Will there be lots of local country-level charts or one global?  
+  
+## Allocation of scarce resources
+If those top-10 givers (including Alice) get all the produced potatoes for free, then what shall the rest 90 persons eat?  
+  
+## Calculating the producing speed of the resource
+It's easy to calculate each variable in A>=G except the ProducingSpeed(r). To calculate it, each producer has to pull his output stats to the community's database daily. What incentives should drive this?
+
+## People, companies and governments
+Shall we create different top givers leaderboards for the people, companies, and govs? Because it would be almost impossible for the persons to compete unless they’re not shareholders of some corporations.  
