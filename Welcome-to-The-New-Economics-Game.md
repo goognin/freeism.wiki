@@ -138,3 +138,18 @@ It's easy to calculate each variable in A>=G except the ProducingSpeed(r). To ca
 
 ## People, companies and governments
 Shall we create different top givers leaderboards for the people, companies, and govs? Because it would be almost impossible for the persons to compete unless they’re not shareholders of some corporations.  
+
+## What's the difference between Freeism and a reputation-based economy?
+The main thing in Freeism is utility, while the reputation-based economies are focused on trust. 
+
+Freeism isn't asking you if your car will start its engine tomorrow.
+It's asking you what value you got out of the car today.
+
+Capitalism, for instance, views things as capital - as having asset. 
+Freeism views things as being disposable. They don't have any value if they're not being used by the people. 
+
+Freeism algorithmically tries to optimize and saturate the efficient use of a thing.
+In Capitalism, using a thing could damage its value and therefore reduce its holding as an asset, so things often go unused in order to "park" money in it.
+
+Freeism is not trying to model future outcome or behavior of an individual or institution.
+It's merely trying to record present and historic utility as a reward function for public accounting.
